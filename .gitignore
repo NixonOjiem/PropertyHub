@@ -25,7 +25,7 @@ secrets.yaml
 /backend/logs
 /backend/__pycache__
 /backend/*.pyc
-/backend/client_secret_1088773727270-h7t9gs2vsg0iqokiuh9pn172gqt6001p.apps.googleusercontent.com.json
+client_secret_*.apps.googleusercontent.com.json
 
 # ----------------------------------------------------------------------
 # 💻 FRONTEND IGNORING (Assuming React/Vue/Angular structure)
