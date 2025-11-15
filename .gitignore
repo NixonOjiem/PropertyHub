@@ -1,0 +1,52 @@
+# ----------------------------------------------------------------------
+# 🔒 SECRETS & ENVIRONMENT FILES (CRITICAL) 🔒
+# NEVER commit files containing credentials, API keys, or database passwords.
+# This applies to both frontend and backend.
+# ----------------------------------------------------------------------
+*.env
+.env.*
+!.env.example # Keep an example file if you use one
+
+# Generic secrets/config files
+*.key
+*.pem
+*.p12
+credentials.json
+secrets.yaml
+
+# ----------------------------------------------------------------------
+# 📦 BACKEND IGNORING (Assuming Node.js/Python structure)
+# Placed here for project-wide ignoring
+# ----------------------------------------------------------------------
+/backend/node_modules
+/backend/venv
+/backend/dist
+/backend/build
+/backend/logs
+/backend/__pycache__
+/backend/*.pyc
+/backend/client_secret_1088773727270-h7t9gs2vsg0iqokiuh9pn172gqt6001p.apps.googleusercontent.com.json
+
+# ----------------------------------------------------------------------
+# 💻 FRONTEND IGNORING (Assuming React/Vue/Angular structure)
+# Placed here for project-wide ignoring
+# ----------------------------------------------------------------------
+/frontend/node_modules
+/frontend/dist
+/frontend/build
+/frontend/out
+/frontend/temp
+
+# ----------------------------------------------------------------------
+# ⚙️ GENERAL & OS FILES
+# ----------------------------------------------------------------------
+# VS Code
+.vscode/
+
+# IDE Files (IntelliJ, etc.)
+.idea/
+*.iml
+
+# Operating System Files
+.DS_Store
+Thumbs.db
